@@ -1,5 +1,6 @@
 node_modules
 .next
 .env
-dev.db
-dev.db-journal
+.env.local
+dist
+build
